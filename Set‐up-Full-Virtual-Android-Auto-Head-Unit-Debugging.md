@@ -15,10 +15,10 @@ Following these steps should result in a working virtual device chain:
    ![image](https://github.com/user-attachments/assets/4034b096-37ff-42be-8842-797679c5d7cd)
 
 4. Booted the AVD, logged in with my test gmail, skipped all the set-up and disabled automatic updates in the play store.
-5. Downloaded and installed the latest x86_64 Android Auto apk (currently <https://www.apkmirror.com/apk/google-inc/android-auto/android-auto-12-4-6428-release/android-auto-12-4-642818-release-android-apk-download/>)
+5. Downloaded and installed the latest x86_64 Android Auto apk (currently <https://www.apkmirror.com/apk/google-inc/android-auto/android-auto-12-6-6432-release/android-auto-12-6-643248-release-android-apk-download/>)
 And installed it through adb:
     ```cmd
-    adb install "<APK Download Path>\com.google.android.projection.gearhead_12.4.642818-release-124642818_minAPI26(x86_64)(nodpi)_apkmirror.com.apk"
+    adb install "<APK Download Path>\com.google.android.projection.gearhead_12.6.643248-release-126643248_minAPI26(x86_64)(nodpi)_apkmirror.com.apk"
     ```
 6. Started ReFreezer in debug mode (in my case from VsCode)
 7. Activated Developer Mode in the device (7 taps on build number)
