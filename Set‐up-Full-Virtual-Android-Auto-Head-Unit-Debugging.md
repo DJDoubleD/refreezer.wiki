@@ -20,7 +20,9 @@ And installed it through adb:
     ```cmd
     adb install "<APK Download Path>\com.google.android.projection.gearhead_12.6.643248-release-126643248_minAPI26(x86_64)(nodpi)_apkmirror.com.apk"
     ```
-6. Started ReFreezer in debug mode (in my case from VsCode)
+6. Started ReFreezer in debug mode (in my case from VsCode)  
+   ReFreezer needs to be running on the device first before android auto is connected in order for tracks to be able to play from the head unit.
+   When the app is launched from the head unit directly, it uses a different entry point (not the MainActivity.java) and thus doesn't create the method channel to start the streaming server.
 7. Activated Developer Mode in the device (7 taps on build number)
 8. Activated Developer Mode in Android Auto
     - Settings => Connection Preferences => Android Auto => 7 taps on "Version"
