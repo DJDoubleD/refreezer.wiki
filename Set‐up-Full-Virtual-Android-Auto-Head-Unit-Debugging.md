@@ -15,11 +15,17 @@ Following these steps should result in a working virtual device chain:
    ![image](https://github.com/user-attachments/assets/4034b096-37ff-42be-8842-797679c5d7cd)
 
 4. Booted the AVD, logged in with my test gmail, skipped all the set-up and disabled automatic updates in the play store.
-5. Downloaded and installed the latest x86_64 Android Auto apk (currently <https://www.apkmirror.com/apk/google-inc/android-auto/android-auto-12-6-6432-release/android-auto-12-6-643248-release-android-apk-download/>)
+5. Downloaded and installed the latest x86_64 Android Auto apk (e.g. <https://www.apkmirror.com/apk/google-inc/android-auto/android-auto-12-6-6432-release/android-auto-12-6-643248-release-android-apk-download/>)
 And installed it through adb:
     ```cmd
     adb install "<APK Download Path>\com.google.android.projection.gearhead_12.6.643248-release-126643248_minAPI26(x86_64)(nodpi)_apkmirror.com.apk"
     ```
+    If you get the notification that the Android Auto app isn't compatible with your device, try to use the latest x86_64 version. When using apkmirror, the latest version are in .apkm bundles.
+    Just unzip the .apkm in a folder and in that folder install the app with:
+    ```cmd
+    adb install-multiple base.apk split_config.x86_64.apk split_config.en.apk split_config.xxhdpi.apk
+    ```
+
 6. Started ReFreezer in debug mode (in my case from VsCode)  
    ReFreezer needs to be running on the device first before android auto is connected in order for tracks to be able to play from the head unit.
    When the app is launched from the head unit directly, it uses a different entry point (not the MainActivity.java) and thus doesn't create the method channel to start the streaming server.
